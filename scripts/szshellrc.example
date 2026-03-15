@@ -1,0 +1,20 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  ~/.szshellrc — SzShell startup configuration
+#  Copy this file to your home directory to customise your shell.
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Useful aliases ────────────────────────────────────────────────────────────
+alias ll="ls -la"
+alias la="ls -A"
+alias l="ls -CF"
+alias ..="cd .."
+alias ...="cd ../.."
+alias grep="grep --color=auto"
+alias cls="clear"
+
+# ── Environment ───────────────────────────────────────────────────────────────
+export EDITOR="nano"
+export PAGER="less"
+
+# ── Custom greeting (comment out to disable) ──────────────────────────────────
+echo "Welcome back! Type 'help' to see SzShell built-ins."
